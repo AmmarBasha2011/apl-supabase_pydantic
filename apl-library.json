@@ -1,0 +1,20 @@
+{
+  "name": "supabase_pydantic",
+  "package": "supabase-pydantic",
+  "version": "1.0.0",
+  "title": "مكتبة supabase_pydantic للغة APL",
+  "description": "مكتبة supabase_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة supabase_pydantic.",
+  "entry": "supabase_pydantic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "supabase-pydantic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "supabase_pydantic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-supabase_pydantic"
+}
